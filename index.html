@@ -3,44 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Epiphany — Mobile Apps &amp; Utilities</title>
+  <title>Epiphany — Independent App Studio</title>
   <style>
-  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #121212; color: #EAEAEA; line-height: 1.6; }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 36px 18px 48px; }
-  .brand { color: #4CAF50; font-size: 32px; font-weight: 800; margin: 0 0 6px; text-align: center; }
-  .sub { color: #AAA; font-size: 15px; text-align: center; margin: 0 0 28px; }
-  .card { background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 20px; margin-bottom: 18px; }
-  .card h2 { margin: 0 0 8px; font-size: 20px; color: #FFF; }
-  .card p, .card li { color: #CCC; font-size: 14px; }
-  .card ul { padding-left: 18px; margin: 10px 0 16px; }
-  .btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 14px; }
-  .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; }
-  .btn-green { background: #2E7D32; color: #FFF; }
-  .btn-dark { background: #2A2A2A; color: #4FC3F7; border: 1px solid #3A3A3A; }
-  .back { display: inline-block; color: #81C784; text-decoration: none; font-size: 13px; margin-bottom: 18px; }
-  .footer { text-align: center; color: #777; font-size: 12px; margin-top: 32px; }
-</style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #121212; color: #EAEAEA; line-height: 1.6; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 38px 18px 52px; }
+    .brand { color: #4CAF50; font-size: 34px; font-weight: 800; margin: 0 0 6px; text-align: center; }
+    .sub { color: #AAA; font-size: 15px; text-align: center; margin: 0 auto 26px; max-width: 540px; }
+    .about { background: #181818; border: 1px solid #2A2A2A; border-radius: 12px; padding: 16px 20px; margin-bottom: 26px; font-size: 14px; color: #CCC; }
+    .section-title { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: #888; margin: 0 0 12px; }
+    .card { background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 22px; margin-bottom: 18px; }
+    .card h2 { margin: 0 0 6px; font-size: 22px; color: #FFF; }
+    .badge { display: inline-block; background: #1B3B22; color: #81C784; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; margin-bottom: 10px; }
+    .card p { color: #CCC; font-size: 14px; margin: 0 0 16px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-block; padding: 10px 15px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 13px; }
+    .btn-green { background: #2E7D32; color: #FFF; }
+    .btn-blue { background: #1565C0; color: #FFF; }
+    .btn-dark { background: #2A2A2A; color: #E0E0E0; border: 1px solid #3A3A3A; }
+    .footer { text-align: center; color: #777; font-size: 12px; margin-top: 36px; }
+    .footer a { color: #81C784; text-decoration: none; }
+  </style>
 </head>
 <body>
   <div class="wrap">
     <h1 class="brand">Epiphany</h1>
-    <p class="sub">Independent Android &amp; Fire OS App Studio</p>
+    <p class="sub">Independent mobile software studio building fast, offline-first utilities for Android and Fire OS.</p>
+
+    <div class="about">
+      <strong>About Epiphany:</strong> We build lightweight, privacy-respecting tools that work reliably without mandatory accounts or cloud lock-in. Need help with any of our apps? Reach out directly at <a href="mailto:epiphanyvoyager@gmail.com" style="color:#4FC3F7;text-decoration:none;">epiphanyvoyager@gmail.com</a>.
+    </div>
+
+    <div class="section-title">Published Apps</div>
 
     <div class="card">
+      <span class="badge">ANDROID &amp; FIRE OS</span>
       <h2>Audifiy &amp; Audifiy+</h2>
-      <p>Offline PDF, EPUB, DOCX, and OCR Audiobook Reader for Android and Fire OS.</p>
-      <ul>
-        <li>Read and listen to PDF, EPUB, DOCX, ODT, MOBI, FB2, TXT, HTML, and RTF files offline</li>
-        <li>Offline image OCR and multi-page image-to-PDF folder syncing</li>
-        <li>Crisp vector PDF zoom with synchronized sentence highlighting and native TTS</li>
-      </ul>
+      <p>Offline PDF, EPUB, DOCX, and OCR Audiobook Reader with synchronized sentence highlighting and native Android Text-to-Speech.</p>
       <div class="btns">
-        <a class="btn btn-green" href="/audifiy/">Privacy Policy &amp; App Info</a>
+        <a class="btn btn-green" href="/audifiy/">App Details &amp; Stores</a>
+        <a class="btn btn-blue" href="https://www.amazon.com/s?k=Audifiy" target="_blank" rel="noopener">Amazon Appstore</a>
+        <a class="btn btn-dark" href="/audifiy/privacy.html">Privacy Policy</a>
         <a class="btn btn-dark" href="mailto:epiphanyvoyager@gmail.com?subject=Audifiy%20Support">Contact Support</a>
       </div>
     </div>
 
-    <div class="footer">&copy; 2026 Epiphany &bull; Independent App Studio</div>
+    <div class="footer">
+      &copy; 2026 Epiphany &bull; <a href="mailto:epiphanyvoyager@gmail.com">Contact Developer</a>
+    </div>
   </div>
 </body>
 </html>
